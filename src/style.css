@@ -402,6 +402,16 @@ body {
   opacity: 0.55;
 }
 
+.entry-link {
+  margin: 12px 0 0;
+  font-size: 13px;
+}
+
+.entry-link a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
 .entry-points {
   margin: 14px 0 0;
   padding: 0;

@@ -6,7 +6,7 @@
     <title>Raem's World</title>
     <meta
       name="description"
-      content="Raem's World - a generative typographic field that clears into a CV."
+      content="Raem Rahman studies computer science and mathematics at Harvey Mudd College. Explore his work on random heaps, representation learning and software systems."
     />
     <!-- Favicon: the R badge in the theme blue (path-based, so it renders
          identically in the tab - no web-font dependency). -->
@@ -80,7 +80,7 @@
           </li>
           <li>
             <a
-              href="https://drive.google.com/file/d/1KY1tFYdZoZx9lyqNdNAqCU4w6EqBCq9-/view?usp=sharing"
+              href="/Raem-Rahman-resume.pdf"
               target="_blank"
               rel="noopener"
               >Resume</a
@@ -93,15 +93,11 @@
         <header class="cv-hero">
           <div class="cv-name-row">
             <h1 class="cv-name">Raem Rahman</h1>
-            <span class="cv-badge">ai / ml engineer</span>
+            <span class="cv-badge">cs + math</span>
           </div>
           <div class="cv-intro">
-            <p>
-              I'm a CS + Math student at Harvey Mudd building AI/ML systems -
-              risk models, RAG search, and agentic tooling.
-            </p>
-            <p>I like turning noisy, real-world data into things that ship.</p>
-            <p>Currently exploring ML engineering and applied research.</p>
+            <p>I'm a CS and math student at Harvey Mudd. I'll be joining SpaceX as a software engineering intern in summer 2027.</p>
+            <p>Right now I'm studying how much disorder survives in a random heap and when different training objectives learn the same representation.</p>
           </div>
           <p class="cv-contact">
             Claremont, CA &nbsp;·&nbsp; (909) 360-6950 &nbsp;·&nbsp;
@@ -116,7 +112,7 @@
               <div class="entry-head-main">
                 <h3 class="entry-title">Harvey Mudd College</h3>
                 <p class="entry-org">
-                  B.S. in Computer Science and Mathematics · GPA (major): 3.5
+                  B.S. in Computer Science and Mathematics
                 </p>
               </div>
               <div class="entry-head-meta">
@@ -129,7 +125,7 @@
             <div class="entry-head">
               <div class="entry-head-main">
                 <h3 class="entry-title">Aitchison College</h3>
-                <p class="entry-org">High School Diploma · GPA: 3.89</p>
+                <p class="entry-org">High School Diploma</p>
               </div>
               <div class="entry-head-meta">
                 <p class="entry-place">Lahore, Pakistan</p>
@@ -144,6 +140,18 @@
           <article class="entry">
             <div class="entry-head">
               <div class="entry-head-main">
+                <h3 class="entry-title">Incoming Software Engineering Intern</h3>
+                <p class="entry-org">SpaceX</p>
+              </div>
+              <div class="entry-head-meta">
+                <p class="entry-place">Palo Alto, CA</p>
+                <p class="entry-date">Summer 2027</p>
+              </div>
+            </div>
+          </article>
+          <article class="entry">
+            <div class="entry-head">
+              <div class="entry-head-main">
                 <h3 class="entry-title">AI / Machine Learning Engineer Intern</h3>
                 <p class="entry-org">Mindigital</p>
               </div>
@@ -153,20 +161,8 @@
               </div>
             </div>
             <ul class="entry-points">
-              <li>
-                Engineered a novel risk feature for a loan-default prediction
-                model on a heavily biased dataset, lifting backtest PR-AUC from
-                0.78 to 0.83 (+0.05, a ~6% relative gain) using a
-                gradient-boosted tree model (tested XGBoost, LightGBM, CatBoost),
-                increasing default prediction accuracy and profitability.
-              </li>
-              <li>
-                Built a Docker-ized hybrid semantic + keyword search knowledge
-                base application (Obsidian, pgvector) with agentic automation
-                (Ollama, Hermes) for data logging and report generation, reducing
-                manual reporting overhead and improving internal information
-                retrieval - deployed on-premise for data-privacy compliance.
-              </li>
+              <li>Raised backtest PR-AUC from 0.78 to 0.83 by adding a credit-risk feature to a gradient-boosted loan-default model.</li>
+              <li>Built an on-premises search tool for internal notes using keyword and vector retrieval in PostgreSQL with pgvector. Packaged the service with Docker and automated report generation.</li>
             </ul>
           </article>
           <article class="entry">
@@ -224,16 +220,86 @@
         </section>
 
         <section class="cv-section">
+          <h2 class="cv-section-title">research_</h2>
+          <article class="entry">
+            <div class="entry-head">
+              <div class="entry-head-main">
+                <h3 class="entry-title">Cross-level inversions in random heaps</h3>
+                <p class="entry-org">Independent research in algorithms and probabilistic combinatorics</p>
+              </div>
+              <div class="entry-head-meta">
+                <p class="entry-place">Working paper</p>
+                <p class="entry-date">Oct 2026 – present</p>
+              </div>
+            </div>
+            <ul class="entry-points">
+              <li>A min-heap orders parents before their children. How often does a node still outrank a shallower node on another branch? I defined a statistic for those pairs and computed its exact mean on perfect trees with up to 32,767 nodes.</li>
+            </ul>
+            <p class="entry-link"><a href="/heap-inversions/">Explore the heap-inversions project</a></p>
+          </article>
+          <article class="entry">
+            <div class="entry-head">
+              <div class="entry-head-main">
+                <h3 class="entry-title">JEPA and representation learning</h3>
+                <p class="entry-org">Independent study with Prof. Weiqing Gu beginning winter 2026–27</p>
+              </div>
+              <div class="entry-head-meta">
+                <p class="entry-place">Harvey Mudd College</p>
+                <p class="entry-date">Nov 2026 – present</p>
+              </div>
+            </div>
+            <ul class="entry-points">
+              <li>I tested eight loss functions in a whitened JEPA model. They ranked candidate embeddings differently, yet all eight converged to the same embedding up to rotation.</li>
+              <li>I also checked a bound on representation differences across 400 random operator pairs. It held in every trial.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="cv-section">
+          <h2 class="cv-section-title">selected projects_</h2>
+          <article class="entry">
+            <div class="entry-head">
+              <div class="entry-head-main">
+                <h3 class="entry-title">Satellite-pass simulation</h3>
+                <p class="entry-org">C++</p>
+              </div>
+              <div class="entry-head-meta">
+                <p class="entry-date">2026</p>
+              </div>
+            </div>
+            <ul class="entry-points">
+              <li>Modeled a satellite passing over a rotating ground target and calculated the pointing angle, signal delay and Doppler shift throughout the pass.</li>
+            </ul>
+            <p class="entry-link"><a href="https://github.com/raemr/satellite-simulation">View the simulation on GitHub</a></p>
+          </article>
+          <article class="entry">
+            <div class="entry-head">
+              <div class="entry-head-main">
+                <h3 class="entry-title">Learning residual forces in drone flight</h3>
+                <p class="entry-org">Mathematics of Big Data</p>
+              </div>
+              <div class="entry-head-meta">
+                <p class="entry-place">Harvey Mudd College</p>
+                <p class="entry-date">Fall 2026</p>
+              </div>
+            </div>
+            <ul class="entry-points">
+              <li>Fit linear and neural corrections to the forces a thrust-only model missed on NeuroBEM flight data. Using distance from the training data to decide when to apply a correction did not improve predictions.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="cv-section">
           <h2 class="cv-section-title">skills_</h2>
           <dl class="skills">
             <div class="skill-row">
               <dt>Languages &amp; Tools</dt>
-              <dd>Python, SQL, Git</dd>
+              <dd>C++, Python, SQL, Git, Linux</dd>
             </div>
             <div class="skill-row">
               <dt>Machine Learning &amp; AI</dt>
               <dd>
-                scikit-learn, PyTorch, NumPy, pandas, LangChain, RAG (semantic +
+                scikit-learn, PyTorch, XGBoost, LightGBM, CatBoost, NumPy, pandas, LangChain, RAG (semantic +
                 keyword retrieval), OpenAI &amp; Anthropic APIs, ReportLab, PyPDF
               </dd>
             </div>
@@ -257,27 +323,14 @@
         <section class="cv-section">
           <h2 class="cv-section-title">honors_</h2>
           <ul class="honors">
-            <li>
-              <strong>Top 10%, Calculus</strong> - Stanford Math Tournament.
-            </li>
-            <li>
-              <strong>Winner</strong> - Pakistan Mathematics Modeling
-              Competition; selected for the Pakistan National Mathematics
-              Modeling Team (2024).
-            </li>
-            <li>
-              <strong>Top 40 nationally</strong> - invited to the Pakistan
-              National Mathematics Team (IMO) Selection Camp, reserved for the
-              top 40 ranked mathematics students in the country.
-            </li>
-            <li>
-              <strong>1st globally</strong> - Caribou Computer Science Coding
-              Competition (2024).
-            </li>
-            <li>
-              <strong>1st in Pakistan</strong> - South East Asian Math Olympiad
-              (SEAMO); invited to the global finals in Singapore (2024).
-            </li>
+            <li><strong>Top 40 nationally</strong>, Pakistan IMO selection camp (2024).</li>
+            <li><strong>Winner</strong>, Pakistan Mathematics Modeling Competition, selected for the national team (2024).</li>
+            <li><strong>1st in Pakistan as team captain</strong>, PYCST, selected for the national team (2025).</li>
+            <li><strong>1st worldwide, gold medal</strong>, American Math Olympiad (2023).</li>
+            <li><strong>1st worldwide</strong>, Caribou Computer Science Coding Competition (2024).</li>
+            <li><strong>1st in Pakistan</strong>, South East Asian Math Olympiad (2024).</li>
+            <li><strong>Top 10% in calculus</strong>, Stanford Math Tournament (2024).</li>
+            <li><strong>Ten A* grades</strong>, IGCSE examinations (2023).</li>
           </ul>
         </section>
 
